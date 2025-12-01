@@ -39,8 +39,8 @@ public class HelloRestController {
      */
     @GetMapping("/hello")
     public String getGello(){
-        nbRequetes++;
-        return "nbRequetes : "  + nbRequetes;
-        //return helloService.sayHello();
+        // nbRequetes++;
+        // return "nbRequetes : "  + nbRequetes;
+        return helloService.sayHello();
     }
 }
